@@ -1,0 +1,18 @@
+[project]
+name = "mcp-staticscan"
+version = "0.1.0"
+description = "MCP Server for Static Code Analysis (Veracode-style)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "semgrep>=1.0.0",
+    "bandit>=1.7.0",
+]
+
+[project.scripts]
+mcp-staticscan = "mcp_staticscan.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
